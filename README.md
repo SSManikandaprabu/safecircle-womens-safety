@@ -3,12 +3,7 @@
 # 🛡️ SafeCircle AI
 ### **Next-Gen Women's Safety, Live Guardian Radar & Neural Route Intelligence Platform**
 
-[![Platform](https://img.shields.io/badge/Platform-Android%20(API%2026--34)%20%7C%20Web-6750A4?style=for-the-badge&logo=android&logoColor=white)](https://github.com/SSManikandaprabu/safecircle-womens-safety)
-[![Kotlin](https://img.shields.io/badge/Kotlin-2.0.20-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
-[![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
-[![Firebase](https://img.shields.io/badge/Firebase-Auth%20%7C%20Firestore%20%7C%20FCM-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](https://firebase.google.com/)
-[![Hilt](https://img.shields.io/badge/DI-Dagger%20Hilt%202.51-B3261E?style=for-the-badge&logo=google&logoColor=white)](https://dagger.dev/hilt/)
-[![Room DB](https://img.shields.io/badge/Offline--First-Room%20SQLite-10B981?style=for-the-badge&logo=sqlite&logoColor=white)](https://developer.android.com/training/data-storage/room)
+[%20%7C%20Web-6750A4?style=for-the-badge&logo=android&logoColor=white)](https://github.com/SSManikandaprabu/safecircle-womens-safety)
 
 <p align="center">
   <b>Your Circle, Always Connected.</b><br/>
